@@ -13,6 +13,8 @@ Politeness is crucial, but should not be overused. For example, when giving inst
 
 Tone should remain active, and it should be clear who's doing what. 
 
+Most of the time it's better to address a reader as "you" and not "we". The only exception may be tutorials.
+
 ## Headings
 The following rules are applied to headings:
 - One main heading per page
@@ -36,5 +38,9 @@ The following are good practices for headings:
 Don't jump immediately to another heading. Add content between them.
 
 ## Procedures
+At some point of your path as a technical writer you will have to describe procedures - set of steps for users to follow to achieve their desired outcome.
+
+The first sentence should be introductory and include imperative verb. 
+
 
 ## Kinds of technical documentation
