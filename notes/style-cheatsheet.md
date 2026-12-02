@@ -40,7 +40,39 @@ Don't jump immediately to another heading. Add content between them.
 ## Procedures
 At some point of your path as a technical writer you will have to describe procedures - set of steps for users to follow to achieve their desired outcome.
 
-The first sentence should be introductory and include imperative verb. 
+The first sentence should be introductory and include imperative verb.
 
+Always use complete sentences. Sentence should be completed by the bulleted list.
+
+Verb form should remain consistent throughout the doc.
+
+If step is optional, it should be mentioned before the step itself. For example:
+```
+Optional: Using CSS for styling
+```
+Avoid using space-related terms such as above, below or right-hand side. Better practice is to use words such as <i>preceding</i> or <i>following</i>.
+
+When describing a piece of code avoid giving a command to run a code but rather focus on what code itself actually does.
+
+If the user must press any keyboards (such as <i>Enter</i>) specify it. But don't include keyboard shortcuts. For example, don't say <i>Ctrl+C</i> instead of Copy.
+
+If there are more than one way to complete a step choose the best and most efficient one.
+
+Ensure the user has all the information what's needed <b>before</b> they start. For example:
+```
+The following sortware and hardware are required:
+...
+```
+
+Include as few steps as possible.
+
+You can use ">" to describe a flow. For example:
+```
+Edit > Copy
+```
+But if the sequence is too long consider breaking down the step.
+
+Focus on only one reader decision at a time. Keep it concise and on point. Don't overwhelm the reader.
 
 ## Kinds of technical documentation
+4 main kinds of technical documentation are following:
