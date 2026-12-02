@@ -1,6 +1,6 @@
 # Technical Writing Guide
 
-This is my personal cheatsheet to writing technical documentation. I crafted it based on <a href="https://developers.google.com/style">Google Developer Documentation Style Guide</a> and <a href="https://diataxis.fr/">Diátaxis</a>.
+This is my personal cheatsheet to writing technical documentation. I crafted it based on [Google Developer Documentation Style Guide](https://developers.google.com/style) and [Diátaxis](https://diataxis.fr/).
 
 
 ## Language and Tone
@@ -120,3 +120,9 @@ Explanation provides more context and background about one particular topic.
 - Feel free to include opinions
 - The main goal for user is to gain broader theory of the topic, not necessarily practical right away
 - Should be treated as a study material, and not work
+
+A compass to understand what exactly you need to write:
+
+<img src="imgs/diataxis-compass.png">
+
+You can learn more about [Diátaxis compass](https://diataxis.fr/compass/).
