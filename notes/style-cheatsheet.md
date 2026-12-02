@@ -76,3 +76,47 @@ Focus on only one reader decision at a time. Keep it concise and on point. Don't
 
 ## Kinds of technical documentation
 4 main kinds of technical documentation are following:
+
+### Tutorial
+
+Tutorial is a lesson when a reader learns something by doing. The main goal is for a reader to understand what they're doing.
+
+You're a teacher in the context of a tutorial, but you're not there with a student to correct them on the go. So you need to find a way to be present through text alone.
+
+Your reader is usually a learner. So you need to ensure they follow the tutorial exactly.
+
+#### How to write a good tutorial?
+- Keep the tone informative, but not too pushy
+- It's possible to use "we" to avoid the superiority
+- Give the precise result a reader should achieve after every step
+- Make them confident and excited about learning
+
+### How-to Guide
+
+How-to is usually a practical solution to an existing problem. Except more competent readers. They are concerned with work to be done, and not studying.
+
+#### How to write a good How-to?
+- Remember - people came for solution, so avoid over explanation
+- Do not teach. If there's anything extra they need to know just refer to the separate study material
+- Choose the best way to achieve result
+- Do not give your personal opinion if the result they try to achieve is a good practice
+
+### Reference
+
+Reference contains the technical descriptions. They are plain facts. Reference should be neutral and precise.
+
+#### How to write a good reference?
+- Should not be concerned with reader's goal
+- Propositional and theoretical knowledge and is not a guide to action
+- Concerned about work
+- Should be taken seriously without a place for figurative statements
+
+### Explanation
+
+Explanation provides more context and background about one particular topic.
+
+#### How to write a good explanation?
+- Look at one topic from different perspectives
+- Feel free to include opinions
+- The main goal for user is to gain broader theory of the topic, not necessarily practical right away
+- Should be treated as a study material, and not work
