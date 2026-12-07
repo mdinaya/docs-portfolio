@@ -1,0 +1,8 @@
+site_name: Dina's Portfolio
+nav:
+  - Home: index.md
+  - About: about.md
+  - Projects: projects.md
+markdown_extensions:
+  - toc:
+      permalink: true
