@@ -12,9 +12,12 @@ In this repository, I share the following things:
 
   I believe a technical writing portfolio should be plain and simple. So, I decided to start with the most basic version possible. I'll gradually fill it with some of my best work.
 
-## Contact me
+## Connect
 
 I'm looking to connect with people from technical backgrounds. If you're one of them, feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/madina-tusupova/).
+
+## Contribution
+I would love to contribute and write docs for your project. Reach out if help needed.
 
 ## AI Usage
 
