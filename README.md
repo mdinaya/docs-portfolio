@@ -8,7 +8,7 @@ In this repository, I share the following things:
 
   Small steps, PRs, and quick updates on what I've been working on. This isn't meant to be a portfolio, but rather a little diary where I document my progress.
 
-- [My portfolio website](./portfolio-website/)
+- [My portfolio website](https://mdinaya.github.io/docs-portfolio/)
 
   I believe a technical writing portfolio should be plain and simple. So, I decided to start with the most basic version possible. I'll gradually fill it with some of my best work.
 
