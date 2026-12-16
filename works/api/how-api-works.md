@@ -1,3 +1,5 @@
+You can read this piece on [Substack](https://kindatechtalk.substack.com/p/api-explained-but-i-respect-your?r=9cjvdt&utm_campaign=post-expanded-share&utm_medium=web).
+
 # API explained (but I respect your time)
 
 What you need (both are free):
