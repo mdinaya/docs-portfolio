@@ -15,4 +15,4 @@ Later, as a typical member of my generation, I changed multiple jobs, but in my 
 So, after careful consideration, I decided it's time to try my hand at writing. But this time, to my full potential.
 
 
-P.S. If you made it this far, I recently started a [Substack](https://dinaverse.substack.com/).
+P.S. If you made it this far, I recently started a [Substack](https://kindatechtalk.substack.com/).
