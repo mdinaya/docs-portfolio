@@ -1,0 +1,35 @@
+# Docs as Code or How to Write Documentation Your Team Will Understand
+
+*How to adopt a docs-as-code system and why it'll change the way you work. A **very** comprehensive guide.*
+
+## Introduction
+
+Docs-as-code is a concept where you treat your documentation the same way you'd treat software code.
+
+In practice, it means the following:
+
+- Documentation is stored in a Git repository, either in the same repository as the project or in a separate repository.
+- It's written in Markdown.
+- Documentation is written and updated collaboratively.
+- Static site generators are used to build and publish it (such as MkDocs).
+- Documentation has versions and is updated in parallel with the software.
+
+Long story short, if you're thinking about how to adopt this system, just approach your documentation the same way you'd approach a code project.
+
+You can stop here if you're only interested in what docs-as-code is, but if you want to gain a deeper understanding of how it works and get some hands-on experience, keep reading.
+
+Naturally, you may ask, "But what's all this hassle for?" Well, I have some serious reasons:
+
+- Developers are more likely to get involved in the documentation process because they understand the tools. Most of them don't like writing docs, but there's a higher chance they'll actually document the changes they've made if they can use something familiar, such as Markdown and Git.
+
+- Using Git lets us keep track of versions, making it easier to navigate changes and see who did what. It's also handy if you ever need to undo changes.
+
+- It's free and perfect if your team (or budget) is small.
+
+- You can make documentation as deep or as shallow as you like. Since it's a repository, it's very easy to customize it to your needs.
+
+- Static site generators make it effortless to publish updated documentation online. Once you push your changes, the documentation can be automatically rebuilt, making those changes visible on your website. You can even fully automate the process.
+
+Now we know what docs-as-code is and why it's useful. By the end of this guide, you'll have gained a deeper understanding of it, learned some of the best approaches to writing technical documentation, and gained hands-on experience working with a real (almost) Git repository.
+
+## Understanding the Fundamentals
