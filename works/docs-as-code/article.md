@@ -33,3 +33,33 @@ Naturally, you may ask, "But what's all this hassle for?" Well, I have some seri
 Now we know what docs-as-code is and why it's useful. By the end of this guide, you'll have gained a deeper understanding of it, learned some of the best approaches to writing technical documentation, and gained hands-on experience working with a real (almost) Git repository.
 
 ## Understanding the Fundamentals
+
+We can break down the docs-as-code workflow as follows:
+
+### 1. Writing
+
+A pretty obvious one. I'm not going to get into the details of how to write good documentation, choose a tone, and blah blah. But I've got a [quick, handy cheatsheet](notes/style-cheatsheet.md) if you're interested.
+
+### 2. Review
+
+Every change a team member makes to the documentation should be reviewed by a maintainer. It can be you or anyone who has a good understanding of both the technical concepts and technical documentation.
+
+During the review, the maintainer basically decides whether the updates are appropriate, accurate, and clear enough to be published.
+
+### 3. Build
+
+Depending on how your documentation is configured, it will be built into a website (HTML) or another format, such as PDF.
+
+This is where static site generators come into play. They take your source files, process them, and generate the final output that readers will see.
+
+### 4. Publish
+
+Once the documentation is built, it's published on the official website and is ready to be read.
+
+This process can be done manually or automated using CI/CD tools. In the latter case, every approved change pushed to the repository can trigger a new build and deployment, keeping the published documentation up-to-date.
+
+### 5. Maintain
+
+It's important for documentation to always stay up-to-date. This means the repository is constantly evolving alongside the software code.
+
+In an ideal world, documentation should roll out together with each software release. Any new or updated features should always be documented, so readers aren't left with outdated information.
