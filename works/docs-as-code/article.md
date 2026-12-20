@@ -63,3 +63,17 @@ This process can be done manually or automated using CI/CD tools. In the latter 
 It's important for documentation to always stay up-to-date. This means the repository is constantly evolving alongside the software code.
 
 In an ideal world, documentation should roll out together with each software release. Any new or updated features should always be documented, so readers aren't left with outdated information.
+
+## Version Control
+
+To keep track of changes, access older versions, and roll back if necessary, version control comes in handy.
+
+One of the most widely used version control systems (VCS) is Git. To set it up, follow the [Setting up Git guide](https://docs.github.com/en/get-started/git-basics/set-up-git).
+
+Git is a *distributed* version control system (DVCS). It means that every contributor can have a complete copy of the repository, including its history on their local machine such as laptop. Unlike *centralized* version control systems, where contributors rely on a central server to access the project history, Git allows you to work locally and synchronize your changes with others when needed.
+
+With version control, it's easy to keep track of commits, revisit earlier versions, and collaborate asynchronously.
+
+One thing worth clarifying is the difference between *Git* and *GitHub*. Git is the actual version control system that tracks changes to your files. GitHub is a hosting platform that stores Git repositories online and provides additional collaboration tools, such as pull requests, issue tracking, and code reviews. We will look at them in details later.
+
+In short, Git helps you manage your project's history, while GitHub makes it easier to share and collaborate on it.
