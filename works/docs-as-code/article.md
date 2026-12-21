@@ -77,3 +77,50 @@ With version control, it's easy to keep track of commits, revisit earlier versio
 One thing worth clarifying is the difference between *Git* and *GitHub*. Git is the actual version control system that tracks changes to your files. GitHub is a hosting platform that stores Git repositories online and provides additional collaboration tools, such as pull requests, issue tracking, and code reviews. We will look at them in details later.
 
 In short, Git helps you manage your project's history, while GitHub makes it easier to share and collaborate on it.
+
+## Git Practice
+
+Now this is the practical part! Here are a few things you'll need to follow along:
+
+- **Git setup**
+- **GitHub account**
+
+  If you don't have the latter, follow this [Creating a GitHub account guide](https://docs.github.com/en/account-and-profile/how-tos/account-management/creating-an-account-on-github).
+
+- **Code editor**
+
+  There are a lot of code editors out there, but we'll be using one of the most popular ones: Visual Studio Code. You can download it from [their official website](https://code.visualstudio.com/download).
+
+Now that you have all the prerequisites, you're good to go!
+
+Throughout this exercise, you'll be using a [repository for a fictional API](https://github.com/mdinaya/fictional-api) created and maintained by me.
+
+### Installing the Repository Locally
+
+First, you need your own copy of the repository you'll be working on. A repository is essentially a project folder that contains all its files, along with their version history.
+
+See the **Fork** button on the right? By forking a repository, you create your own copy of it under your GitHub account. This allows you to experiment with the project and make changes without affecting the original repository.
+
+Once you've forked the repository, you need to get your copy onto your local machine.
+
+In VS Code, use the shortcut **Ctrl + `** (or **Cmd + `** on macOS) to open the integrated terminal. You'll see something similar to this:
+
+[TODO: Terminal screenshot]
+
+What you see is called a **terminal**. It's a text-based interface that allows you to interact with and control your computer using commands.
+
+To clone your fork locally, use the following command:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/fictional-api.git
+```
+
+Replace `YOUR_USERNAME` in the URL with your own GitHub username.
+
+Now you have a local copy of your repository! Let's navigate to it. For this, you can use the following command in your terminal:
+
+```bash
+cd fictional-api
+```
+
+### Writing
