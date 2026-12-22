@@ -103,9 +103,9 @@ See the **Fork** button on the right? By forking a repository, you create your o
 
 Once you've forked the repository, you need to get your copy onto your local machine.
 
-In VS Code, use the shortcut **Ctrl + `** (or **Cmd + `** on macOS) to open the integrated terminal. You'll see something similar to this:
+In VS Code, use the shortcut **Ctrl + \`** (or **Cmd + \`** on macOS) to open the integrated terminal. You'll see something similar to this:
 
-[TODO: Terminal screenshot]
+![Terminal in VS Code Screenshot](imgs/terminal-screenshot.png)
 
 What you see is called a **terminal**. It's a text-based interface that allows you to interact with and control your computer using commands.
 
