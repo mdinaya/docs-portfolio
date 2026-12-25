@@ -139,4 +139,24 @@ Once you run the command, VS Code will open your repository. You'll see its file
 
 And that's it! You're ready to start working on your first documentation contribution.
 
-### Writing
+### Making your first contribution
+
+The fictional-api has the following structure:
+```
+├── docs/
+│   └── main-docs.md
+├── main.py
+└── README.md
+```
+- `docs/` contains the API documentation.
+- `main.py` contains the API itself.
+- `README.md` provides an overview of the project.
+
+`main.py` is the API we'll be improving documentation for.
+
+Navigate to `docs -> main-docs.md`. You'll see some documentation is already written. But it's lacking an example response to the `GET /` endpoint.
+
+Now you'll be the one to write it! There's a [GitHub issue](https://github.com/mdinaya/fictional-api/issues/2) opened for it. So follow the requirements and update the existing docs.
+
+Once you're happy with changes we'll move on to preparing your first commit.
+
