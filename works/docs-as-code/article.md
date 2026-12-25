@@ -111,7 +111,7 @@ What you see is called a **terminal**. It's a text-based interface that allows y
 
 To clone your fork locally, use the following command:
 
-```bash
+```
 git clone https://github.com/YOUR_USERNAME/fictional-api.git
 ```
 
@@ -119,8 +119,24 @@ Replace `YOUR_USERNAME` in the URL with your own GitHub username.
 
 Now you have a local copy of your repository! Let's navigate to it. For this, you can use the following command in your terminal:
 
-```bash
+```
 cd fictional-api
 ```
+
+Now that you're inside your repository, it's time to open it in VS Code.
+
+You can do this directly from the terminal using the following command:
+
+```
+code .
+```
+
+The `.` tells VS Code to open the current directory (in our case, `fictional-api`).
+
+Once you run the command, VS Code will open your repository. You'll see its files and folders in the **Explorer** panel on the left.
+
+![Fictional API repository opened in VS Code](imgs/repository-in-vscode.png)
+
+And that's it! You're ready to start working on your first documentation contribution.
 
 ### Writing
