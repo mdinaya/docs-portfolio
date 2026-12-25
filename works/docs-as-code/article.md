@@ -42,7 +42,7 @@ A pretty obvious one. I'm not going to get into the details of how to write good
 
 ### 2. Review
 
-Every change a team member makes to the documentation should be reviewed by a maintainer. It can be you or anyone who has a good understanding of both the technical concepts and technical documentation.
+Every change a team member makes to the documentation should be reviewed by a maintainer. It can be you or anyone who has a good understanding of both the technical concepts and documentation.
 
 During the review, the maintainer basically decides whether the updates are appropriate, accurate, and clear enough to be published.
 
@@ -103,7 +103,7 @@ See the **Fork** button on the right? By forking a repository, you create your o
 
 Once you've forked the repository, you need to get your copy onto your local machine.
 
-In VS Code, use the shortcut **Ctrl + \`** (or **Cmd + \`** on macOS) to open the integrated terminal. You'll see something similar to this:
+In VS Code, use the shortcut **Ctrl + \`** to open the integrated terminal. You'll see something similar to this:
 
 ![Terminal in VS Code Screenshot](imgs/terminal-screenshot.png)
 
