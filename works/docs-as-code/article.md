@@ -135,7 +135,7 @@ The `.` tells VS Code to open the current directory (in our case, `fictional-api
 
 Once you run the command, VS Code will open your repository. You'll see its files and folders in the **Explorer** panel on the left.
 
-![Fictional API repository opened in VS Code](imgs/repository-in-vscode.png)
+![Fictional API repository opened in VS Code](imgs/repo-opened-in-vscode.png)
 
 And that's it! You're ready to start working on your first documentation contribution.
 
