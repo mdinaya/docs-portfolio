@@ -135,28 +135,70 @@ The `.` tells VS Code to open the current directory (in our case, `fictional-api
 
 Once you run the command, VS Code will open your repository. You'll see its files and folders in the **Explorer** panel on the left.
 
-![Fictional API repository opened in VS Code](imgs/repository-in-vscode.png)
+![Fictional API repository opened in VS Code](imgs/repo-opened-in-vscode.png)
 
 And that's it! You're ready to start working on your first documentation contribution.
 
-### Making your first contribution
+### Making Your First Contribution
 
-The fictional-api has the following structure:
-```
+Before making any changes, it's usually better to create a separate branch. A branch is an independent line of development within your repository. It allows you to work on changes without affecting the main branch and makes it easier to track your work and review it later.
+
+Remember that you've already forked the original repository. Now we're going to create a branch inside your fork.
+
+To do this directly in VS Code, open **Source Control** by clicking its icon on the left sidebar.
+
+![Source Control in VS Code](imgs/source-control.png)
+
+You should see your current repository listed there. To create a new branch, click on the current branch name in the bottom-left corner of VS Code. Select **Create new branch** from the menu.
+
+Alternatively, you can open the Command Palette and search for `Git: Create Branch`.
+
+Name your branch something like `extended-docs`. You can now see the name of your new branch in the bottom-left corner. This means you're ready to make changes without affecting the main branch.
+
+![New branch in VS Code](imgs/new-branch.png)
+
+Now let's get to the actual documentation!
+
+The `fictional-api` repository has the following structure:
+
+```text
+fictional-api/
 ├── docs/
 │   └── main-docs.md
 ├── main.py
 └── README.md
 ```
+
 - `docs/` contains the API documentation.
 - `main.py` contains the API itself.
 - `README.md` provides an overview of the project.
 
-`main.py` is the API we'll be improving documentation for.
+The `main.py` file contains the API we'll be documenting.
 
-Navigate to `docs -> main-docs.md`. You'll see some documentation is already written. But it's lacking an example response to the `GET /` endpoint.
+Navigate to `docs/` and open `main-docs.md`. You'll see that some documentation is already in place, but it's missing an example response for the `GET /` endpoint.
 
-Now you'll be the one to write it! There's a [GitHub issue](https://github.com/mdinaya/fictional-api/issues/2) opened for it. So follow the requirements and update the existing docs.
+Now it's your turn to write it! There's a [GitHub Issue](https://github.com/mdinaya/fictional-api/issues/2) describing what needs to be added. Follow the requirements and update the existing documentation.
 
-Once you're happy with changes we'll move on to preparing your first commit.
+Once you're happy with your changes, we'll move on to preparing your first commit.
 
+### Committing Changes
+
+Now that you've made your changes, it's time to save them in Git history. This is done by creating a **commit**.
+
+Open **Source Control** again. You'll see a list of files that have been modified. You can click on each file to review the changes you've made.
+
+In the **Message** field, enter a short and descriptive commit message explaining what you've changed. It's generally a good practice to use the imperative mood and keep messages concise.
+
+For our `fictional-api` example, something like this would work:
+
+```text
+Document GET / response
+```
+
+Once you're happy with the message, click **Commit** (the checkmark icon).
+
+Your changes are now saved in your local Git history!
+
+To upload your branch and its commits to GitHub, click **Publish Branch**. This will push your branch to your fork on GitHub.
+
+And that's it! You're now ready to open your first Pull Request.
